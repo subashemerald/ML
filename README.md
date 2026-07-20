@@ -120,7 +120,7 @@ Confusion matrix:
 
 ## Files
 
-- `shiyam.ipynb` — the full notebook (data loading → preprocessing → training → evaluation)
+- `subash.ipynb` — the full notebook (data loading → preprocessing → training → evaluation)
 - `requirements.txt` — Python dependencies
 
 ## License
